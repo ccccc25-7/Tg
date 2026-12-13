@@ -20,7 +20,7 @@ import (
 )
 
 const (
-	defaultDBName         = "Anon"
+	defaultDBName         = "corestz"
 	defaultAPIURL         = "https://api.onegrab.fun"
 	defaultService        = "youtube"
 	defaultDownloadsDir   = "downloads"
